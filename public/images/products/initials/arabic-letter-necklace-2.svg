@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000"><defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F3E2B8"/><stop offset=".45" stop-color="#C9A96E"/><stop offset="1" stop-color="#8E6C38"/>
+  </linearGradient>
+  <linearGradient id="g2" x1="1" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FBF0D2"/><stop offset=".5" stop-color="#D4B57A"/><stop offset="1" stop-color="#A07D45"/>
+  </linearGradient>
+</defs><radialGradient id="bg" cx=".5" cy=".38" r=".8"><stop offset="0" stop-color="#FFFBF2"/><stop offset="1" stop-color="#EADBBF"/></radialGradient>
+<rect width="800" height="1000" fill="url(#bg)"/><g transform="translate(400 540) scale(1.22) rotate(-6) translate(-400 -540)"><ellipse cx="400" cy="880" rx="150" ry="16" fill="#1F1B1A" opacity=".07"/>
+<path d="M140 110 C 190 560, 610 560, 660 110" fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 9"/><path d="M140 110 C 190 560, 610 560, 660 110" fill="none" stroke="#C9A96E" stroke-width="1.4" opacity=".7"/>
+<text x="400" y="760" text-anchor="middle" font-family="'Amiri', 'Traditional Arabic', 'Arabic Typesetting', serif" font-size="260" fill="url(#g)" stroke="#8E6C38" stroke-width="2">م</text>
+<circle cx="400" cy="547" r="9" fill="none" stroke="url(#g)" stroke-width="5"/>
+<path transform="translate(500 560) scale(1.6)" d="M0-10 C1-2 2-1 10 0 C2 1 1 2 0 10 C-1 2-2 1-10 0 C-2-1-1-2 0-10Z" fill="#fff" opacity=".85"/> <path transform="translate(300 700) scale(1.1)" d="M0-10 C1-2 2-1 10 0 C2 1 1 2 0 10 C-1 2-2 1-10 0 C-2-1-1-2 0-10Z" fill="#fff" opacity=".85"/></g></svg>

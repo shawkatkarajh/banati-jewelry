@@ -1,0 +1,232 @@
+[
+  {
+    "id": "gold-ring-stack",
+    "category": "rings",
+    "featured": true,
+    "karat": "18K",
+    "name": { "en": "Statement Gold Rings", "ar": "خواتم ذهب مميزة" },
+    "description": {
+      "en": "Bold details, golden elegance. Textured bands, a sapphire accent and a sparkling star ring, because sometimes one ring is never enough.",
+      "ar": "تفاصيل جريئة وأناقة ذهبية. محابس منقوشة، لمسة ياقوت وخاتم نجمة لامع، لأنو أحياناً خاتم واحد ما بيكفي."
+    },
+    "images": [
+      "/images/products/rings/gold-ring-stack-1.jpg",
+      "/images/products/rings/gold-ring-stack-2.jpg"
+    ]
+  },
+  {
+    "id": "ruby-diamond-link-bracelets",
+    "category": "bracelets",
+    "featured": true,
+    "karat": "18K",
+    "name": { "en": "Ruby & Diamond Link Bracelets", "ar": "أساور حلقات بالياقوت والألماس" },
+    "description": {
+      "en": "A touch of cherry, a hint of ruby and a whole lot of golden elegance. Chunky gold links set with sparkling stones and ruby-red details.",
+      "ar": "لمسة كرز، شوية ياقوت، وكتير أناقة ذهبية. حلقات ذهب عريضة مرصّعة بأحجار لامعة وتفاصيل حمرا متل الياقوت."
+    },
+    "images": [
+      "/images/products/bracelets/ruby-diamond-link-bracelets-1.jpg",
+      "/images/products/bracelets/ruby-diamond-link-bracelets-2.jpg",
+      "/images/products/bracelets/ruby-diamond-link-bracelets-3.jpg",
+      "/images/products/bracelets/ruby-diamond-link-bracelets-4.jpg"
+    ]
+  },
+  {
+    "id": "cuban-lock-bracelet",
+    "category": "bracelets",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "Cuban Link Bracelet with Diamond Lock", "ar": "اسوارة كوبية بقفل ألماس" },
+    "description": {
+      "en": "Bold golden links meet a delicate sparkling lock. A statement bracelet that makes all the difference.",
+      "ar": "حلقات ذهب جريئة مع قفل ناعم ولامع. اسوارة بتعمل كل الفرق."
+    },
+    "images": [
+      "/images/products/bracelets/cuban-lock-bracelet-1.jpg",
+      "/images/products/bracelets/cuban-lock-bracelet-2.jpg",
+      "/images/products/bracelets/cuban-lock-bracelet-3.jpg"
+    ]
+  },
+  {
+    "id": "everyday-bangle-stack",
+    "category": "bracelets",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "Everyday Bangle Stack", "ar": "مباريم للّبس اليومي" },
+    "description": {
+      "en": "A little coffee, a little gold and a whole lot of elegance. Fine bangles and bracelets made to be stacked and worn every day.",
+      "ar": "شوية قهوة، شوية ذهب، وكتير أناقة. مباريم وأساور ناعمة معمولة لتنلبس سوا كل يوم."
+    },
+    "images": [
+      "/images/products/bracelets/everyday-bangle-stack-1.jpg",
+      "/images/products/bracelets/everyday-bangle-stack-2.jpg",
+      "/images/products/bracelets/everyday-bangle-stack-3.jpg",
+      "/images/products/bracelets/everyday-bangle-stack-4.jpg"
+    ]
+  },
+  {
+    "id": "perfect-bracelet-stack",
+    "category": "bracelets",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "The Perfect Bracelet Stack", "ar": "تنسيق الأساور المثالي" },
+    "description": {
+      "en": "Because the perfect stack is all in the details. Cuban links, a tennis bracelet, bamboo and bead textures in warm gold.",
+      "ar": "لأنو التنسيق المثالي كلّه بالتفاصيل. حلقات كوبية، اسوارة تنس، ونقشات بامبو وحبّات بذهب دافي."
+    },
+    "images": [
+      "/images/products/bracelets/perfect-bracelet-stack-1.jpg",
+      "/images/products/bracelets/perfect-bracelet-stack-2.jpg"
+    ]
+  },
+  {
+    "id": "mens-leather-bracelets",
+    "category": "bracelets",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "Men's Leather Bracelets", "ar": "أساور جلد رجالية" },
+    "description": {
+      "en": "Effortless style, timeless character. Men's leather bracelets with gold details, crafted for those who appreciate the details.",
+      "ar": "ستايل سهل وشخصية ما بتنتهي. أساور جلد رجالية مع تفاصيل ذهب، للي بيقدّر التفاصيل."
+    },
+    "images": [
+      "/images/products/bracelets/mens-leather-bracelets-1.jpg",
+      "/images/products/bracelets/mens-leather-bracelets-2.jpg"
+    ]
+  },
+  {
+    "id": "layered-link-necklaces",
+    "category": "necklaces",
+    "featured": true,
+    "karat": "18K",
+    "name": { "en": "Layered Link Necklaces", "ar": "سلاسل حلقات طبقات" },
+    "description": {
+      "en": "Layers of elegance, links of luxury. Long gold link chains with tassel and charm details, a golden statement that speaks for itself.",
+      "ar": "طبقات من الأناقة وحلقات من الفخامة. سلاسل ذهب طويلة مع شراشيب ودلّايات، إطلالة ذهبية بتحكي عن حالها."
+    },
+    "images": [
+      "/images/products/necklaces/layered-link-necklaces-1.jpg",
+      "/images/products/necklaces/layered-link-necklaces-2.jpg",
+      "/images/products/necklaces/layered-link-necklaces-3.jpg",
+      "/images/products/necklaces/layered-link-necklaces-4.jpg"
+    ]
+  },
+  {
+    "id": "diamond-choker-pendants",
+    "category": "necklaces",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "Diamond Choker & Pendants", "ar": "تشوكر ألماس ودلّايات" },
+    "description": {
+      "en": "A little diamond sparkle, a whole lot of elegance. A natural-diamond choker layered with delicate pendant necklaces.",
+      "ar": "لمعة ألماس صغيرة وكتير أناقة. تشوكر ألماس طبيعي مع سلاسل ودلّايات ناعمة."
+    },
+    "images": [
+      "/images/products/necklaces/diamond-choker-pendants-1.jpg",
+      "/images/products/necklaces/diamond-choker-pendants-2.jpg"
+    ]
+  },
+  {
+    "id": "gold-coin-necklace",
+    "category": "necklaces",
+    "featured": true,
+    "karat": "21K",
+    "name": { "en": "Gold Coin Necklace", "ar": "سلسال ليرات ذهب" },
+    "description": {
+      "en": "A touch of heritage, a timeless kind of elegance. Gold coin details that never go out of style, with matching bracelets and ring.",
+      "ar": "لمسة من التراث وأناقة ما بتنتهي. ليرات ذهب ما بتطلع من الموضة، مع أساور وخاتم على نفس الستايل."
+    },
+    "images": [
+      "/images/products/necklaces/gold-coin-necklace-1.jpg",
+      "/images/products/necklaces/gold-coin-necklace-2.jpg",
+      "/images/products/necklaces/gold-coin-necklace-3.jpg"
+    ]
+  },
+  {
+    "id": "gold-coin-pendant",
+    "category": "necklaces",
+    "featured": false,
+    "karat": "21K",
+    "name": { "en": "Gold Coin Pendant", "ar": "دلّاية ليرة ذهب" },
+    "description": {
+      "en": "A large engraved gold coin in a polished frame. A classic heritage piece to wear on its own chain.",
+      "ar": "ليرة ذهب كبيرة منقوشة بإطار لمّاع. قطعة تراثية كلاسيكية بتنلبس على سلسالها."
+    },
+    "images": [
+      "/images/products/necklaces/gold-coin-pendant-1.jpg",
+      "/images/products/necklaces/gold-coin-pendant-2.jpg"
+    ]
+  },
+  {
+    "id": "script-initial-necklace",
+    "category": "initials",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "Script Initial Necklace", "ar": "سلسال حرف لاتيني" },
+    "description": {
+      "en": "Your initial in a graceful handwritten script. A personal gift that is worn and treasured every day.",
+      "ar": "أول حرف من اسمك بخط يدوي ناعم. هدية شخصية بتنلبس كل يوم وبتضل غالية."
+    },
+    "images": [
+      "/images/products/initials/script-initial-necklace-1.svg",
+      "/images/products/initials/script-initial-necklace-2.svg"
+    ]
+  },
+  {
+    "id": "arabic-letter-necklace",
+    "category": "initials",
+    "featured": false,
+    "karat": "21K",
+    "name": { "en": "Arabic Letter Necklace", "ar": "سلسال حرف عربي" },
+    "description": {
+      "en": "A beautifully shaped Arabic letter in 21K gold. Choose the letter that means the most to you.",
+      "ar": "حرف عربي بتصميم ناعم بذهب عيار ٢١. اختاري الحرف اللي بيعنيلك أكتر شي."
+    },
+    "images": [
+      "/images/products/initials/arabic-letter-necklace-1.svg",
+      "/images/products/initials/arabic-letter-necklace-2.svg"
+    ]
+  },
+  {
+    "id": "olive-pendants",
+    "category": "olive",
+    "featured": true,
+    "karat": "18K",
+    "name": { "en": "Olive Pendants", "ar": "دلّايات الزيتون" },
+    "description": {
+      "en": "Two pieces. One story. A symbol of heritage, love and timeless beauty, on fine gold chains.",
+      "ar": "قطعتين، قصة وحدة. رمز للتراث والحب والجمال اللي ما بينتهي، على سلاسل ذهب ناعمة."
+    },
+    "images": [
+      "/images/products/olive/olive-pendants-1.jpg",
+      "/images/products/olive/olive-pendants-2.jpg"
+    ]
+  },
+  {
+    "id": "olive-charm-necklace",
+    "category": "olive",
+    "featured": false,
+    "karat": "18K",
+    "name": { "en": "Olive Charm Necklace", "ar": "سلسال دلّاية زيتون" },
+    "description": {
+      "en": "A cluster of golden olives on a classic chain. A meaningful everyday piece rooted in home.",
+      "ar": "عنقود زيتون ذهب على سلسال كلاسيكي. قطعة يومية إلها معنى ومتجذّرة بالبيت."
+    },
+    "images": [
+      "/images/products/olive/olive-charm-necklace-1.jpg",
+      "/images/products/olive/olive-charm-necklace-2.jpg"
+    ]
+  },
+  {
+    "id": "gold-ounce",
+    "category": "ounces",
+    "featured": true,
+    "karat": "24K",
+    "name": { "en": "Gold Ounces 0.25g & 0.5g", "ar": "أونصات ذهب ٠٫٢٥ غ و٠٫٥ غ" },
+    "description": {
+      "en": "Your golden investment starts small. Pure gold bars of 0.25 g and 0.5 g in sealed cards, the easiest way to start saving in gold, or a meaningful gift.",
+      "ar": "بلّش استثمارك بالذهب، ولو بوزن صغير. أونصات ذهب صافي بوزن ٠٫٢٥ غ و٠٫٥ غ بكروت مختومة، أسهل طريقة لتبلّشي توفير بالذهب، أو هدية إلها معنى."
+    },
+    "images": ["/images/products/ounces/gold-ounce-1.jpg"]
+  }
+]

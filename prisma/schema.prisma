@@ -1,0 +1,110 @@
+// Database schema (Netlify Database = managed Postgres). Change it, then: npm run db:migrate
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model AdminUser {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  createdAt    DateTime @default(now())
+}
+
+/// Failed admin logins, for rate limiting (5 per 15 minutes per IP). Stores a hash, never the raw IP.
+model LoginAttempt {
+  id        String   @id @default(uuid())
+  ipHash    String
+  createdAt DateTime @default(now())
+
+  @@index([ipHash, createdAt])
+}
+
+model Category {
+  id       String    @id @default(uuid())
+  slug     String    @unique
+  titleAr  String
+  titleEn  String
+  order    Int       @default(0)
+  products Product[]
+}
+
+enum Karat {
+  K18
+  K21
+  K24
+}
+
+model Product {
+  id            String         @id @default(uuid())
+  slug          String         @unique
+  nameAr        String
+  nameEn        String
+  descriptionAr String?
+  descriptionEn String?
+  karat         Karat          @default(K18)
+  weightGrams   Float?
+  categoryId    String
+  category      Category       @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  isNew         Boolean        @default(false)
+  isFeatured    Boolean        @default(false)
+  isPublished   Boolean        @default(true)
+  order         Int            @default(0)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+  images        ProductImage[]
+  events        Event[]
+
+  @@index([isPublished, order])
+}
+
+model ProductImage {
+  id        String  @id @default(uuid())
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  /// Key in the "product-images" Netlify Blobs store, e.g. products/{productId}/{uuid}.jpg
+  blobKey   String  @unique
+  width     Int
+  height    Int
+  order     Int     @default(0)
+
+  @@index([productId, order])
+}
+
+enum EventType {
+  PAGE_VIEW
+  PRODUCT_VIEW
+  WHATSAPP_CLICK
+  LIKE
+  UNLIKE
+}
+
+enum Device {
+  MOBILE
+  DESKTOP
+}
+
+model Event {
+  id        String    @id @default(uuid())
+  type      EventType
+  productId String?
+  product   Product?  @relation(fields: [productId], references: [id], onDelete: SetNull)
+  path      String
+  locale    String
+  /// sha256(ip + userAgent + daily salt): anonymous, rotates every day, no cookies
+  visitorId String
+  /// Referrer host only (e.g. instagram.com), or null for direct visits
+  referrer  String?
+  device    Device
+  createdAt DateTime  @default(now())
+
+  @@index([type, createdAt])
+  @@index([productId, type])
+  @@index([createdAt])
+}

@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "title": "Banati Jewelry | بناتي للمجوهرات",
+    "description": "Banati Jewelry by Youssef El Halabi: timeless 18K and 21K gold jewelry, initial necklaces, the Olive Collection and gold ounces in Bourj Al-Barajneh, Beirut, Lebanon."
+  },
+  "brand": {
+    "name": "Banati Jewelry",
+    "owner": "Youssef El Halabi",
+    "logoAlt": "Banati Jewelry logo",
+    "footerSubtitle": "Timeless gold pieces",
+    "founderSubtitle": "Founder · Banati Jewelry",
+    "founderLabel": "Founder"
+  },
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "about": "About",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "language": {
+    "label": "Change language"
+  },
+  "common": {
+    "by": "by {owner}",
+    "whatsapp": "WhatsApp",
+    "call": "Call",
+    "directions": "Get directions"
+  },
+  "home": {
+    "browse": "Browse collection",
+    "whatsapp": "WhatsApp us",
+    "categoriesEyebrow": "Our world of gold",
+    "categoriesTitle": "Shop by category",
+    "featuredEyebrow": "Hand-picked",
+    "featuredTitle": "Featured pieces",
+    "viewAll": "View the full collection",
+    "investEyebrow": "Gold investment",
+    "investTitle": "Your golden investment starts small",
+    "investText": "0.25g & 0.5g gold ounces available",
+    "investCta": "See gold ounces"
+  },
+  "instagram": {
+    "eyebrow": "Instagram",
+    "title": "New pieces every week",
+    "text": "Follow us to see the latest arrivals first, straight from the shop.",
+    "cta": "Follow {handle}"
+  },
+  "categories": {
+    "rings": "Rings",
+    "bracelets": "Bracelets & Bangles",
+    "necklaces": "Necklaces & Chokers",
+    "initials": "Initial Necklaces",
+    "olive": "Olive Collection",
+    "ounces": "Gold Ounces"
+  },
+  "collection": {
+    "eyebrow": "The collection",
+    "title": "Pieces made to be loved",
+    "subtitle": "Every piece can be seen in the shop. Message us on WhatsApp to ask about any of them.",
+    "all": "All",
+    "filterLabel": "Filter by category",
+    "empty": "No pieces in this category yet. Check back soon.",
+    "count": "{n} pieces"
+  },
+  "product": {
+    "karat": "Karat",
+    "category": "Category",
+    "ask": "Ask about this piece",
+    "askGreeting": "Hi",
+    "askIntro": "I'd like to ask about this piece:",
+    "askKarat": "{karat}",
+    "askAria": "Ask about {name} on WhatsApp",
+    "new": "New",
+    "like": "Like this piece ({n} likes)",
+    "unlike": "Remove your like ({n} likes)",
+    "weight": "Weight",
+    "grams": "{n} g",
+    "back": "Back to collection",
+    "related": "You may also love",
+    "note": "Message us for weight, sizes and availability. You are always welcome to visit the shop and see it in person.",
+    "image": "Image {n}"
+  },
+  "about": {
+    "eyebrow": "Our story",
+    "title": "A family gold shop in the heart of Bourj Al-Barajneh",
+    "story": [
+      "Banati started as a small family counter at Ain El-Sikka Square, where Youssef El Halabi welcomed neighbours, brides and grandmothers looking for the perfect piece.",
+      "The name means \"my daughters\": every piece is chosen as if it were a gift for our own family. Delicate, honest gold, made to be worn every day and passed down for years.",
+      "Today we bring that same care to every visitor, whether you are choosing an engagement ring, a first bracelet for a newborn, or your first gold ounce as a small investment."
+    ],
+    "valuesTitle": "What we care about",
+    "values": [
+      { "title": "Honest gold", "text": "18K and 21K pieces, clearly marked, with honest advice on every choice." },
+      { "title": "Family service", "text": "We know our customers by name. Take your time, we are here to help." },
+      { "title": "Made to last", "text": "Timeless designs you will still love, and still wear, years from now." }
+    ],
+    "visitCta": "Visit the shop"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Come say hello",
+    "intro": "Visit us at the shop, give us a call, or send a WhatsApp message. We usually reply quickly.",
+    "visitTitle": "Visit us",
+    "callTitle": "Call us",
+    "whatsappTitle": "WhatsApp",
+    "whatsappText": "Send us a photo or a question about any piece.",
+    "whatsappCta": "Chat on WhatsApp",
+    "instagramTitle": "Instagram",
+    "instagramText": "See our newest pieces and stories.",
+    "mapTitle": "Banati Jewelry on Google Maps"
+  },
+  "hours": {
+    "title": "Opening hours",
+    "openNow": "Open now",
+    "closesAt": "Closes at {time}",
+    "closingSoon": "Closing soon",
+    "closed": "Closed",
+    "opensToday": "Opens today at {time}",
+    "opensTomorrow": "Opens tomorrow at {time}",
+    "opensOn": "Opens {day} at {time}",
+    "closedDay": "Closed",
+    "today": "Today",
+    "loading": "Opening hours",
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    }
+  },
+  "footer": {
+    "explore": "Explore",
+    "visit": "Visit us",
+    "follow": "Follow us",
+    "rights": "All rights reserved."
+  },
+  "whatsapp": {
+    "floating": "Chat with us on WhatsApp",
+    "defaultMessage": "Hi, I have a question about your pieces"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to home"
+  }
+}

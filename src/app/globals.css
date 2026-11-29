@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-heading: var(--font-playfair), Georgia, "Times New Roman", serif;
+  --font-body: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html[lang="ar"] {
+  --font-heading: var(--font-amiri), var(--font-playfair), serif;
+  --font-body: var(--font-tajawal), var(--font-inter), system-ui, sans-serif;
+}
+
+@layer base {
+  /* No global smooth scrolling: page changes jump to the top instantly (hidden by the
+     page fade-in). Same-page #anchor links are smooth-scrolled in RouteProgress. */
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-cream text-charcoal antialiased;
+    font-family: var(--font-body);
+  }
+  ::selection {
+    @apply bg-rose-light text-charcoal;
+  }
+  /* Arabic script reads better a touch larger and taller */
+  html[lang="ar"] body {
+    line-height: 1.75;
+  }
+  html[lang="ar"] .font-heading {
+    line-height: 1.5;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .btn {
+    /* Press feedback: scale to 0.97 while pressed (CSS :active, so buttons in server
+       components need no JavaScript). Turned off for reduced motion. */
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-cream active:scale-[0.97] active:duration-100 motion-reduce:active:scale-100;
+  }
+  .btn-dark {
+    @apply bg-charcoal text-cream shadow-soft hover:bg-gold-dark;
+  }
+  .btn-gold {
+    @apply bg-gold text-charcoal shadow-soft hover:bg-gold-light;
+  }
+  .btn-outline {
+    @apply border border-charcoal/20 bg-white/40 text-charcoal hover:border-gold hover:bg-white/80;
+  }
+  .btn-light {
+    @apply bg-cream/95 text-charcoal shadow-soft hover:bg-white;
+  }
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-[0.25em] text-rose-dark;
+  }
+  html[lang="ar"] .eyebrow {
+    @apply text-sm normal-case tracking-normal;
+  }
+  .footer-title {
+    @apply text-xs font-medium uppercase tracking-[0.2em] text-gold;
+  }
+  html[lang="ar"] .footer-title {
+    @apply text-sm normal-case tracking-normal;
+  }
+}
+
+/* Floating WhatsApp button: fades in after 1.5s, then a soft pulse ring every few seconds.
+   Pure CSS, so it works before (and without) JavaScript. */
+@keyframes wa-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes wa-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.35;
+  }
+  45%,
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+.floating-wa {
+  animation: wa-in 0.6s ease-out 1.5s both;
+}
+.wa-pulse {
+  animation: wa-pulse 4s cubic-bezier(0.22, 1, 0.36, 1) 2.5s infinite;
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wa-pulse {
+    animation: none;
+  }
+}
+
+/* Hide the floating WhatsApp button while the mobile menu is open (the menu has its own).
+   !important beats the fade-in animation's fill value. */
+html[data-menu-open] .floating-wa {
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none;
+}
+
+@layer utilities {
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

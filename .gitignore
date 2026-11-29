@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+.env*.local
+.vercel
+.netlify
+
+# Prisma generated client and local dev data
+src/generated/
+.data/
+.netlify/
+
+# Local editor/agent settings
+.claude/
