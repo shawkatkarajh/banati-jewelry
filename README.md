@@ -61,7 +61,7 @@ On Windows PowerShell, if `npm` is blocked: `Set-ExecutionPolicy -Scope CurrentU
 2. Create the database: **Extensions / Integrations → Netlify Database → Enable** for this site (or `netlify db init` in a linked folder). It sets `NETLIFY_DATABASE_URL`.
 3. **Site configuration → Environment variables:** add `AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` (and `NEXT_PUBLIC_SITE_URL` if different).
 4. **Deploy.** Blobs need no setup.
-5. **Seed once** (categories, the 15 sample pieces with photos, the admin user), from your PC:
+5. **Seed once** (categories and pieces from `data/instagram-products.json`, a few older pieces, the admin user), from your PC:
    ```bash
    netlify link
    netlify dev:exec npm run db:seed

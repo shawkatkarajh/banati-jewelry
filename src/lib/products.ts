@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import { shop } from "@/config/shop";
+import instagram from "../../data/instagram-products.json";
 import type { Karat } from "@/generated/prisma/client";
 import { db } from "@/lib/db";
 import type { Locale } from "@/lib/i18n";
@@ -122,9 +123,9 @@ export const getCategories = cache(() =>
       return cats.map((c) => ({
         slug: c.slug,
         title: { ar: c.titleAr, en: c.titleEn },
-        // Cover: the bundled category photo, else the first photo of one of its pieces
+        // Cover: the category's "image" in data/instagram-products.json, else the first photo of one of its pieces
         image:
-          shop.categories.find((s) => s.slug === c.slug)?.image ??
+          instagram.categories.find((s) => s.slug === c.slug)?.image ??
           products.find((p) => p.category === c.slug)?.images[0] ??
           shop.heroImage,
       }));

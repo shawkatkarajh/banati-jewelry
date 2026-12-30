@@ -1,13 +1,14 @@
 "use client";
 
 import { motion, type Variants } from "motion/react";
-import type { ReactNode } from "react";
+import { Children, type ReactNode } from "react";
 import { EASE } from "@/lib/motion";
 
-const container: Variants = {
+/** 80ms between items, but the whole list is in within about a second however long it is. */
+const container = (count: number): Variants => ({
   hidden: {},
-  show: { transition: { staggerChildren: 0.08 } },
-};
+  show: { transition: { staggerChildren: Math.min(0.08, 1 / Math.max(count, 1)) } },
+});
 
 const item: Variants = {
   hidden: { opacity: 0, y: 24 },
@@ -30,7 +31,7 @@ export function Stagger({
   return (
     <Comp
       className={className}
-      variants={container}
+      variants={container(Children.count(children))}
       initial="hidden"
       whileInView="show"
       viewport={{ once: true, amount }}

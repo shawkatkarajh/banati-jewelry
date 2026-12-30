@@ -1,0 +1,1023 @@
+{
+  "categories": [
+    {
+      "slug": "rings",
+      "titleAr": "خواتم",
+      "titleEn": "Rings",
+      "image": "/images/products/rings/rings-04.jpg"
+    },
+    {
+      "slug": "bracelets",
+      "titleAr": "أساور ومباريم",
+      "titleEn": "Bracelets & Bangles",
+      "image": "/images/products/bracelets/bracelets-04.jpg"
+    },
+    {
+      "slug": "necklaces",
+      "titleAr": "سلاسل وتشوكر",
+      "titleEn": "Necklaces & Chokers",
+      "image": "/images/products/necklaces/necklaces-02.jpg"
+    },
+    {
+      "slug": "initials",
+      "titleAr": "سلاسل بأول حرف وبالاسم",
+      "titleEn": "Initial & Name Necklaces",
+      "image": "/images/products/initials/initials-03.jpg"
+    },
+    {
+      "slug": "olive",
+      "titleAr": "مجموعة الزيتون",
+      "titleEn": "Olive Collection",
+      "image": "/images/products/olive/olive-02.jpg"
+    },
+    {
+      "slug": "ounces",
+      "titleAr": "أونصات ذهب",
+      "titleEn": "Gold Ounces",
+      "image": "/images/products/ounces/ounces-01.jpg"
+    },
+    {
+      "slug": "earrings",
+      "titleAr": "حلق وأقراط",
+      "titleEn": "Earrings",
+      "image": "/images/products/earrings/earrings-04.jpg"
+    }
+  ],
+  "products": [
+    {
+      "slug": "rings-01",
+      "nameAr": "خاتم ذهب أبيض بفصوص",
+      "nameEn": "Ring 01",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-01.jpg"
+      ]
+    },
+    {
+      "slug": "rings-02",
+      "nameAr": "خواتم وإسوارة",
+      "nameEn": "Ring 02",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-02.jpg"
+      ]
+    },
+    {
+      "slug": "rings-03",
+      "nameAr": "خواتم بحجر أزرق",
+      "nameEn": "Ring 03",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-03.jpg"
+      ]
+    },
+    {
+      "slug": "rings-04",
+      "nameAr": "خاتم الفراشة",
+      "nameEn": "Ring 04",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": true,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-04.jpg"
+      ]
+    },
+    {
+      "slug": "rings-05",
+      "nameAr": "خواتم بأحجار ملوّنة",
+      "nameEn": "Ring 05",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-05.jpg"
+      ]
+    },
+    {
+      "slug": "rings-06",
+      "nameAr": "خواتم ناعمة",
+      "nameEn": "Ring 06",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-06.jpg"
+      ]
+    },
+    {
+      "slug": "rings-07",
+      "nameAr": "خاتم بفصوص متحركة",
+      "nameEn": "Ring 07",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-07.jpg"
+      ]
+    },
+    {
+      "slug": "rings-08",
+      "nameAr": "خاتم الحيّة",
+      "nameEn": "Ring 08",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-08.jpg"
+      ]
+    },
+    {
+      "slug": "rings-09",
+      "nameAr": "خواتم ملتوية",
+      "nameEn": "Ring 09",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-09.jpg"
+      ]
+    },
+    {
+      "slug": "rings-10",
+      "nameAr": "خواتم بقلب",
+      "nameEn": "Ring 10",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-10.jpg"
+      ]
+    },
+    {
+      "slug": "rings-11",
+      "nameAr": "خاتم بحجر عقيق أحمر",
+      "nameEn": "Ring 11",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-11.jpg"
+      ]
+    },
+    {
+      "slug": "rings-12",
+      "nameAr": "خاتم بحجر عقيق",
+      "nameEn": "Ring 12",
+      "category": "rings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/rings/rings-12.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-01",
+      "nameAr": "أساور بحجر أزرق",
+      "nameEn": "Bracelet 01",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-01.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-02",
+      "nameAr": "إسوارة كفّ",
+      "nameEn": "Bracelet 02",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-02.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-03",
+      "nameAr": "أساور طبقات",
+      "nameEn": "Bracelet 03",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-03.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-04",
+      "nameAr": "أساور حلقات بالياقوت والألماس",
+      "nameEn": "Bracelet 04",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": true,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-04.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-05",
+      "nameAr": "أساور عريضة",
+      "nameEn": "Bracelet 05",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-05.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-06",
+      "nameAr": "إسوارة سلسلة عريضة",
+      "nameEn": "Bracelet 06",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-06.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-07",
+      "nameAr": "أساور ناعمة",
+      "nameEn": "Bracelet 07",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-07.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-08",
+      "nameAr": "أساور مشكّلة",
+      "nameEn": "Bracelet 08",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-08.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-09",
+      "nameAr": "أساور كوبي عريضة",
+      "nameEn": "Bracelet 09",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-09.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-10",
+      "nameAr": "أساور مبرومة",
+      "nameEn": "Bracelet 10",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-10.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-11",
+      "nameAr": "أساور وخواتم",
+      "nameEn": "Bracelet 11",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-11.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-12",
+      "nameAr": "أساور بحجر أخضر",
+      "nameEn": "Bracelet 12",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-12.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-13",
+      "nameAr": "أساور ناعمة طبقات",
+      "nameEn": "Bracelet 13",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-13.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-14",
+      "nameAr": "إسوارة عريضة بحرف",
+      "nameEn": "Bracelet 14",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-14.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-15",
+      "nameAr": "أساور بحرف الاسم",
+      "nameEn": "Bracelet 15",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": true,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-15.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-16",
+      "nameAr": "أساور فخمة",
+      "nameEn": "Bracelet 16",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-16.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-17",
+      "nameAr": "أساور كوبي",
+      "nameEn": "Bracelet 17",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-17.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-18",
+      "nameAr": "إسوارة مبرومة",
+      "nameEn": "Bracelet 18",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-18.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-19",
+      "nameAr": "إسوارة بفصوص",
+      "nameEn": "Bracelet 19",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-19.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-20",
+      "nameAr": "أساور حلقات",
+      "nameEn": "Bracelet 20",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-20.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-21",
+      "nameAr": "أساور حلقات طبقات",
+      "nameEn": "Bracelet 21",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-21.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-22",
+      "nameAr": "أساور حلقات كبيرة",
+      "nameEn": "Bracelet 22",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-22.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-23",
+      "nameAr": "إسوارة حلقات ناعمة",
+      "nameEn": "Bracelet 23",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-23.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-24",
+      "nameAr": "أساور بتعليقات",
+      "nameEn": "Bracelet 24",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-24.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-25",
+      "nameAr": "أساور دائرية",
+      "nameEn": "Bracelet 25",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-25.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-26",
+      "nameAr": "أساور حلقات عريضة",
+      "nameEn": "Bracelet 26",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-26.jpg"
+      ]
+    },
+    {
+      "slug": "bracelets-27",
+      "nameAr": "أساور مرصّعة",
+      "nameEn": "Bracelet 27",
+      "category": "bracelets",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/bracelets/bracelets-27.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-01",
+      "nameAr": "سلسال بدلّاية",
+      "nameEn": "Necklace 01",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-01.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-02",
+      "nameAr": "سلسال بأقراص",
+      "nameEn": "Necklace 02",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-02.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-03",
+      "nameAr": "سلاسل حلقات طبقات",
+      "nameEn": "Necklace 03",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-03.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-04",
+      "nameAr": "سلسال ليرات ذهب",
+      "nameEn": "Necklace 04",
+      "category": "necklaces",
+      "karat": "21K",
+      "weightGrams": null,
+      "featured": true,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-04.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-05",
+      "nameAr": "سلاسل طبقات بفصوص",
+      "nameEn": "Necklace 05",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-05.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-06",
+      "nameAr": "سلسال الفراشة",
+      "nameEn": "Necklace 06",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-06.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-07",
+      "nameAr": "طقم الفراشة",
+      "nameEn": "Necklace 07",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-07.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-08",
+      "nameAr": "سلاسل طبقات ناعمة",
+      "nameEn": "Necklace 08",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-08.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-09",
+      "nameAr": "سلسال بدائرة",
+      "nameEn": "Necklace 09",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-09.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-10",
+      "nameAr": "سلاسل بفصوص متحركة",
+      "nameEn": "Necklace 10",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-10.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-11",
+      "nameAr": "سلسال بفص ناعم",
+      "nameEn": "Necklace 11",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-11.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-12",
+      "nameAr": "سلسال ناعم",
+      "nameEn": "Necklace 12",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-12.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-13",
+      "nameAr": "سلاسل بقلوب",
+      "nameEn": "Necklace 13",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-13.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-14",
+      "nameAr": "سلسال بقلب",
+      "nameEn": "Necklace 14",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-14.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-15",
+      "nameAr": "سلسال بليرة",
+      "nameEn": "Necklace 15",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-15.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-16",
+      "nameAr": "دلّاية بحجر عقيق",
+      "nameEn": "Necklace 16",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-16.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-17",
+      "nameAr": "سلسال عريض",
+      "nameEn": "Necklace 17",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-17.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-18",
+      "nameAr": "سلسال بفصوص ملوّنة",
+      "nameEn": "Necklace 18",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-18.jpg"
+      ]
+    },
+    {
+      "slug": "necklaces-19",
+      "nameAr": "سلسال تنس",
+      "nameEn": "Necklace 19",
+      "category": "necklaces",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/necklaces/necklaces-19.jpg"
+      ]
+    },
+    {
+      "slug": "initials-01",
+      "nameAr": "سنسال بالاسم",
+      "nameEn": "Name Necklace 01",
+      "category": "initials",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/initials/initials-01.jpg"
+      ]
+    },
+    {
+      "slug": "initials-02",
+      "nameAr": "سلسال بالاسم بالعربي",
+      "nameEn": "Name Necklace 02",
+      "category": "initials",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/initials/initials-02.jpg"
+      ]
+    },
+    {
+      "slug": "initials-03",
+      "nameAr": "سلسال بأول حرف",
+      "nameEn": "Name Necklace 03",
+      "category": "initials",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": true,
+      "isNew": false,
+      "images": [
+        "/images/products/initials/initials-03.jpg"
+      ]
+    },
+    {
+      "slug": "initials-04",
+      "nameAr": "دلّاية بالاسم",
+      "nameEn": "Name Necklace 04",
+      "category": "initials",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/initials/initials-04.jpg"
+      ]
+    },
+    {
+      "slug": "initials-05",
+      "nameAr": "دلّايات أحرف",
+      "nameEn": "Name Necklace 05",
+      "category": "initials",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/initials/initials-05.jpg"
+      ]
+    },
+    {
+      "slug": "olive-01",
+      "nameAr": "دلّاية الزيتون",
+      "nameEn": "Olive Pendant 01",
+      "category": "olive",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/olive/olive-01.jpg"
+      ]
+    },
+    {
+      "slug": "olive-02",
+      "nameAr": "دلّايات الزيتون والخريطة",
+      "nameEn": "Olive Pendant 02",
+      "category": "olive",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/olive/olive-02.jpg"
+      ]
+    },
+    {
+      "slug": "ounces-01",
+      "nameAr": "أونصات ذهب ٠٫٢٥ غ و٠٫٥ غ",
+      "nameEn": "Gold Ounce 01",
+      "category": "ounces",
+      "karat": "24K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/ounces/ounces-01.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-01",
+      "nameAr": "حلق بفصوص",
+      "nameEn": "Earrings 01",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-01.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-02",
+      "nameAr": "طقم قلوب",
+      "nameEn": "Earrings 02",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-02.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-03",
+      "nameAr": "حلق طويل",
+      "nameEn": "Earrings 03",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-03.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-04",
+      "nameAr": "حلق بتعليقات",
+      "nameEn": "Earrings 04",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": true,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-04.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-05",
+      "nameAr": "حلق مستطيل",
+      "nameEn": "Earrings 05",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-05.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-06",
+      "nameAr": "حلق شراريب",
+      "nameEn": "Earrings 06",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-06.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-07",
+      "nameAr": "حلق طويل مشكّل",
+      "nameEn": "Earrings 07",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-07.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-08",
+      "nameAr": "حلق ناعم",
+      "nameEn": "Earrings 08",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-08.jpg"
+      ]
+    },
+    {
+      "slug": "earrings-09",
+      "nameAr": "حلق دائري",
+      "nameEn": "Earrings 09",
+      "category": "earrings",
+      "karat": "18K",
+      "weightGrams": null,
+      "featured": false,
+      "isNew": false,
+      "images": [
+        "/images/products/earrings/earrings-09.jpg"
+      ]
+    }
+  ]
+}

@@ -47,8 +47,9 @@ export function CollectionView({
       {list.length === 0 ? (
         <p className="py-20 text-center text-charcoal-soft">{dict.collection.empty}</p>
       ) : (
-        // Keyed by category, so switching filters replays the staggered entrance
-        <Stagger key={active} as="ul" amount={0.05} className="mt-6 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-3">
+        // Keyed by category, so switching filters replays the staggered entrance.
+        // amount 0: a share of this long list could be taller than a phone screen and never show
+        <Stagger key={active} as="ul" amount={0} className="mt-6 grid grid-cols-2 gap-x-4 gap-y-10 sm:gap-x-6 lg:grid-cols-3">
           {list.map((product) => (
             <StaggerItem as="li" key={product.id}>
               <ProductCard product={product} locale={locale} categoryLabel={labels[product.category] ?? ""} />

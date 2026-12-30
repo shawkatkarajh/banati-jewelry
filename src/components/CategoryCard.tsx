@@ -17,13 +17,13 @@ export default function CategoryCard({
   return (
     <Link
       href={`${href(locale, "collection")}?category=${slug}`}
-      className="group relative block aspect-[4/5] overflow-hidden rounded-3xl bg-[#F3ECE4] shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold sm:aspect-[3/4]"
+      className="group relative block aspect-[4/5] overflow-hidden rounded-3xl bg-[#F3ECE4] shadow-soft focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
     >
       <FadeImage
         src={image}
         alt=""
         fill
-        sizes="(min-width: 768px) 30vw, 50vw"
+        sizes="(min-width: 1024px) 25vw, (min-width: 768px) 30vw, 50vw"
         className="object-cover group-hover:scale-[1.04] motion-reduce:!scale-100"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/15 via-35% to-transparent to-60%" />

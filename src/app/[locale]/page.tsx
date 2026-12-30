@@ -55,9 +55,14 @@ export default async function HomePage({ params }: Props) {
         <Reveal>
           <SectionHeading eyebrow={dict.home.categoriesEyebrow} title={dict.home.categoriesTitle} />
         </Reveal>
-        <Stagger as="ul" className="mt-12 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3">
+        <Stagger as="ul" className="mt-12 flex flex-wrap justify-center gap-4 sm:gap-6">
           {categories.map((cat) => (
-            <StaggerItem as="li" key={cat.slug}>
+            // Flex instead of grid, so an incomplete last row is centered
+            <StaggerItem
+              as="li"
+              key={cat.slug}
+              className="w-[calc((100%-1rem)/2)] sm:w-[calc((100%-1.5rem)/2)] md:w-[calc((100%-3rem)/3)] lg:w-[calc((100%-4.5rem)/4)]"
+            >
               <CategoryCard slug={cat.slug} image={cat.image} label={cat.title[locale]} locale={locale} />
             </StaggerItem>
           ))}

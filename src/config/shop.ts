@@ -49,14 +49,4 @@ export const shop = {
   heroImage: "/images/hero.jpg", // a photo; shown behind the home page title with a dark overlay
   aboutImage: "/images/about.jpg",
   ogImage: "/og-image.jpg", // 1200x630 JPG/PNG shown when the link is shared
-
-  // Fallback categories (used until Sanity is connected). Names are in src/locales/*.json under "categories".
-  categories: [
-    { slug: "rings", image: "/images/categories/rings.jpg" },
-    { slug: "bracelets", image: "/images/categories/bracelets.jpg" },
-    { slug: "necklaces", image: "/images/categories/necklaces.jpg" },
-    { slug: "initials", image: "/images/categories/initials.svg" },
-    { slug: "olive", image: "/images/categories/olive.jpg" },
-    { slug: "ounces", image: "/images/categories/ounces.jpg" },
-  ],
 } as const;
