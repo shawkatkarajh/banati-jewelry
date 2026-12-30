@@ -38,7 +38,7 @@ On Windows PowerShell, if `npm` is blocked: `Set-ExecutionPolicy -Scope CurrentU
 | `NETLIFY_DB_URL` | set **automatically** by Netlify Database | Postgres connection used by Prisma |
 | `DATABASE_URL` | optional (`.env.local`) | overrides the above, e.g. the local `prisma dev` database |
 | `AUTH_SECRET` | Netlify + `.env.local` | long random string for login sessions (`openssl rand -base64 48`) |
-| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | Netlify + `.env.local` | the admin account the seed creates (password: 10+ characters) |
+| `ADMIN_EMAIL`, `ADMIN_PASSWORD` | Netlify + `.env.local` | the admin account, created by the next build if it does not exist yet (password: 10+ characters). Remove `ADMIN_PASSWORD` from Netlify afterwards |
 | `ADMIN_NAME` | optional | defaults to "Youssef El Halabi" |
 | `NEXT_PUBLIC_SITE_URL` | `netlify.toml` / Netlify | live address, for WhatsApp links and link previews |
 | `NETLIFY_SITE_ID`, `NETLIFY_AUTH_TOKEN` | only to seed the **live** Blobs store from your PC | see section 4 |

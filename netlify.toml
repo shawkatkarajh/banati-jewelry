@@ -3,7 +3,7 @@
 # Secrets go in the Netlify UI: Site configuration > Environment variables (see README).
 
 [build]
-  command = "npx prisma migrate deploy && npx tsx prisma/import-instagram.ts --on-request && npm run build"
+  command = "npx prisma migrate deploy && npx tsx prisma/create-admin.ts && npx tsx prisma/import-instagram.ts --on-request && npm run build"
   publish = ".next"
 
 [build.environment]
