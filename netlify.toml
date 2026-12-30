@@ -1,14 +1,14 @@
 # Netlify builds the site from GitHub with its Next.js runtime (installed automatically).
-# Netlify Database provides NETLIFY_DATABASE_URL; database migrations run on every deploy.
+# Netlify Database provides NETLIFY_DB_URL; database migrations run on every deploy.
 # Secrets go in the Netlify UI: Site configuration > Environment variables (see README).
 
 [build]
-  command = "npx prisma migrate deploy && npm run build"
+  command = "npx prisma migrate deploy && npx tsx prisma/import-instagram.ts --on-request && npm run build"
   publish = ".next"
 
 [build.environment]
   NODE_VERSION = "22"
-  NEXT_PUBLIC_SITE_URL = "https://banati-jewelry.netlify.app"
+  NEXT_PUBLIC_SITE_URL = "https://charming-frangipane-cd4ffe.netlify.app"
 
 [dev]
   # `netlify dev` runs `next dev` with the Netlify Database and Blobs available locally

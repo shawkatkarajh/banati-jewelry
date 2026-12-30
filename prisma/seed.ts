@@ -22,8 +22,8 @@ import { imageStorage } from "../src/lib/storage";
 import instagram from "../data/instagram-products.json";
 import olderPieces from "./seed-data/products.json";
 
-const url = process.env.DATABASE_URL || process.env.NETLIFY_DATABASE_URL;
-if (!url) throw new Error("Set DATABASE_URL (or NETLIFY_DATABASE_URL) first");
+const url = process.env.DATABASE_URL || process.env.NETLIFY_DB_URL;
+if (!url) throw new Error("Set DATABASE_URL (or NETLIFY_DB_URL) first");
 const db = new PrismaClient({ adapter: new PrismaPg({ connectionString: url }) });
 
 /** Instagram pieces first, then the older pieces that aren't on that list. */

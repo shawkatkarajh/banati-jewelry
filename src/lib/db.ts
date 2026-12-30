@@ -2,8 +2,8 @@ import "server-only";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { PrismaClient } from "@/generated/prisma/client";
 
-/** Netlify Database provides NETLIFY_DATABASE_URL; DATABASE_URL overrides it (e.g. for local dev). */
-export const databaseUrl = process.env.DATABASE_URL || process.env.NETLIFY_DATABASE_URL || "";
+/** Netlify Database provides NETLIFY_DB_URL; DATABASE_URL overrides it (e.g. for local dev). */
+export const databaseUrl = process.env.DATABASE_URL || process.env.NETLIFY_DB_URL || "";
 
 function createClient() {
   return new PrismaClient({ adapter: new PrismaPg({ connectionString: databaseUrl }) });

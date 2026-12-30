@@ -11,7 +11,7 @@ export default defineConfig({
     seed: "tsx prisma/seed.ts",
   },
   datasource: {
-    // Netlify Database provides NETLIFY_DATABASE_URL; DATABASE_URL overrides it if set
-    url: process.env.DATABASE_URL || process.env.NETLIFY_DATABASE_URL || "",
+    // Netlify Database provides NETLIFY_DB_URL; DATABASE_URL overrides it if set
+    url: process.env.DATABASE_URL || process.env.NETLIFY_DB_URL || "",
   },
 });

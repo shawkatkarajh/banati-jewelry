@@ -35,7 +35,7 @@ On Windows PowerShell, if `npm` is blocked: `Set-ExecutionPolicy -Scope CurrentU
 
 | Variable | Where | What |
 | --- | --- | --- |
-| `NETLIFY_DATABASE_URL` | set **automatically** by Netlify Database | Postgres connection used by Prisma |
+| `NETLIFY_DB_URL` | set **automatically** by Netlify Database | Postgres connection used by Prisma |
 | `DATABASE_URL` | optional (`.env.local`) | overrides the above, e.g. the local `prisma dev` database |
 | `AUTH_SECRET` | Netlify + `.env.local` | long random string for login sessions (`openssl rand -base64 48`) |
 | `ADMIN_EMAIL`, `ADMIN_PASSWORD` | Netlify + `.env.local` | the admin account the seed creates (password: 10+ characters) |
@@ -58,7 +58,7 @@ On Windows PowerShell, if `npm` is blocked: `Set-ExecutionPolicy -Scope CurrentU
 ## 4. Deploy on Netlify
 
 1. Put the project on GitHub, then in Netlify: **Add new site → Import an existing project**. Build settings come from `netlify.toml` (it runs `prisma migrate deploy` on every deploy).
-2. Create the database: **Extensions / Integrations → Netlify Database → Enable** for this site (or `netlify db init` in a linked folder). It sets `NETLIFY_DATABASE_URL`.
+2. The database is created by Netlify on the first deploy, because `@netlify/database` is in `package.json`. It sets `NETLIFY_DB_URL`.
 3. **Site configuration → Environment variables:** add `AUTH_SECRET`, `ADMIN_EMAIL`, `ADMIN_PASSWORD` (and `NEXT_PUBLIC_SITE_URL` if different).
 4. **Deploy.** Blobs need no setup.
 5. **Seed once** (categories and pieces from `data/instagram-products.json`, a few older pieces, the admin user), from your PC:
@@ -67,6 +67,8 @@ On Windows PowerShell, if `npm` is blocked: `Set-ExecutionPolicy -Scope CurrentU
    netlify dev:exec npm run db:seed
    ```
    If `dev:exec` can't reach the live Blobs store, set `NETLIFY_SITE_ID` (Site configuration → General) and `NETLIFY_AUTH_TOKEN` (User settings → Applications → Personal access token) in `.env.local`, put the production `DATABASE_URL` there too, run `npm run db:seed`, then remove them again.
+
+   **Only the missing Instagram pieces and categories** (never changes what is already there): set the Netlify environment variable `IMPORT_INSTAGRAM` to `yes`, deploy once, then remove it.
 6. Open `https://<your-site>/admin` and sign in.
 
 Custom domain: add it in **Domain management**, then update `NEXT_PUBLIC_SITE_URL`.
