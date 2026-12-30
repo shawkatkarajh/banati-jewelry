@@ -26,8 +26,8 @@ const tajawal = Tajawal({
   display: "swap",
 });
 
-export const dynamicParams = false;
-
+// No `dynamicParams = false` here: on Netlify it made these pages return 404 once the admin refreshed
+// them (revalidatePath). Unknown languages are handled by notFound() in the layout below.
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
