@@ -1,5 +1,4 @@
 import { randomUUID } from "node:crypto";
-import sharp from "sharp";
 import { imageStorage } from "@/lib/storage";
 import { absoluteUrl } from "@/lib/site";
 
@@ -31,6 +30,8 @@ export async function storeProductImage(productId: string, file: File) {
     input = Buffer.from(await convert({ buffer: input, format: "JPEG", quality: 0.92 }));
   }
 
+  // Loaded on demand so pages that only need imagePath() never load the native module
+  const { default: sharp } = await import("sharp");
   const { data, info } = await sharp(input)
     .rotate() // apply the phone's EXIF orientation
     .resize({ width: MAX_SIDE, height: MAX_SIDE, fit: "inside", withoutEnlargement: true })

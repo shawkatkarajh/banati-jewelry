@@ -45,7 +45,7 @@ export const shop = {
   // The live website address is set in .env (NEXT_PUBLIC_SITE_URL), see src/lib/site.ts
 
   // Main images (files live in /public)
-  logo: "/images/logo.jpg", // square image (600x600); shown with rounded corners
+  logo: "/images/logo-v2.jpg", // square image (600x600); shown with rounded corners
   heroImage: "/images/hero.jpg", // a photo; shown behind the home page title with a dark overlay
   aboutImage: "/images/about.jpg",
   ogImage: "/og-image.jpg", // 1200x630 JPG/PNG shown when the link is shared
